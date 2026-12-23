@@ -1,0 +1,33 @@
+# Build outputs & published binaries (distributed via GitHub Releases)
+bin/
+obj/
+publish/
+release/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# User & local IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Runtime settings, logs & scanned output (never commit personal data)
+settings.json
+*.log
+*.pdf
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+!assets/*.jpg
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
